@@ -1,0 +1,26 @@
+[
+  {
+    "question": "How do I reset my password?",
+    "expected_answer": "Use the password reset link on the login page."
+  },
+  {
+    "question": "What is the return policy duration?",
+    "expected_answer": "Items can be returned within 30 days of purchase in original packaging."
+  },
+  {
+    "question": "How long does standard shipping take?",
+    "expected_answer": "Standard shipping takes 3 to 5 business days."
+  },
+  {
+    "question": "What are your customer support hours?",
+    "expected_answer": "Support is available Monday to Friday from 9 AM to 6 PM EST."
+  },
+  {
+    "question": "What is your warranty coverage for hardware defects?",
+    "expected_answer": "Hardware items are covered by a 1-year limited manufacturer warranty against defect."
+  },
+  {
+    "question": "What is the stock price of Apple today?",
+    "expected_answer": "I could not find the answer in the support documents. Please rephrase your question or contact support for further help."
+  }
+]

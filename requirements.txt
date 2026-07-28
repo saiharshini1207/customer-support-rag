@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+openai
+psycopg[binary]
+pgvector
+sqlalchemy
+pymupdf
+streamlit
+requests
+python-dotenv
+tenacity
+pytest
+httpx
